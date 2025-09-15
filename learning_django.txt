@@ -1,0 +1,36 @@
+Virtual Envirnment hum project me banaty hai kyun ke hr project ke envirnment different arahe hr project se.
+create virtural envirnment:
+
+- py -m venv .venv
+
+pip  install uv 
+
+create virtual envirnement through uv
+uv venv
+
+install django
+uv pip install django
+
+create django project
+django-admin startproject project_name
+
+run django project
+python manage.py runserver
+
+3 Level of project
+
+root level
+project level
+app level
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Day 02 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+How django works.
+
+User ne request bhjhe request gae urls.py ke pass url check kara then us me views.py pr response deya.
+
+views kabi model, template, or DB ke through bhi response karta hai.
+
+User --------> Request -------------> Urls.py ---------------->views.py
