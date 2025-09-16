@@ -34,3 +34,57 @@ User ne request bhjhe request gae urls.py ke pass url check kara then us me view
 views kabi model, template, or DB ke through bhi response karta hai.
 
 User --------> Request -------------> Urls.py ---------------->views.py
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Day 03
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Template engine:-
+Template engine ka matlab hota hai ke tum apne HTML files ke andar python ka data ya logic embed kar sako.
+
+Django by default Django Template Language (DTL) use karta hai, lekin Jinja bhi ek popular alternative hai jo flask framework me default hai aur django me bhi use kiya ja sakta hai.
+
+Jinja Django me ek template engine hai.
+
+e.g:-
+HTML file me normal text ke sath variable inject karna hai
+ {{ var_name }}
+
+<h1>Hello {{ name }}</h1>
+
+
+Aur Jinja me loops, conditions waghera bhi easily likh sakte ho:
+
+tag syntax
+{%  %}
+
+{% for item in items %}
+  <p>{{ item }}</p>
+{% endfor %}
+
+
+{{ }} → Data/Variable show karne ke liye.
+
+{% %} → Template logic/commands ke liye.
+
+Django me load aur static ka relation static files (CSS, JS, Images) ke sath hota hai.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
