@@ -1,17 +1,9 @@
-{% load static %}
+{% extends "layout.html" %}
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Name is Ammad Ali</title>
-</head>
-<body>
-<link rel="stylesheet" href="{% static 'style.css' %}">
-    <h1>Hello, World!</h1>
-    {% comment %} <link rel="stylesheet" href="{% static 'style.css' %}"> {% endcomment %}
-    <p>This is my Django page.</p>
+{% block title %}
+Home Page
+{% endblock %}
 
-</body>
-</html>
+{% block content %}
+<h1>nav bar content</h1>
+{% endblock  %}

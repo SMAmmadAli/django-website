@@ -72,6 +72,41 @@ tag syntax
 Django me load aur static ka relation static files (CSS, JS, Images) ke sath hota hai.
 
 
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Django App
+project ka ek chhota module / feature.
+
+Django Project vs Django App
+
+Project = pura ka pura tumhara website ya system (ek container).
+
+App = us project ka ek chhota module / feature.
+
+Example:
+
+Project: Hospital Management System
+
+Apps: patients, appointments, billing, doctors
+
+
+App banane ka tareeqa:-
+-------------------------------
+python manage.py startapp app_name
+
+App ko project me register karna
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
