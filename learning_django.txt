@@ -96,6 +96,73 @@ python manage.py startapp app_name
 
 App ko project me register karna
 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Day 04
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Tailwind in django:-
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Day 05 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Create super User
+
+first migrate the all changes. then create super User
+1. python manage.py migrate
+
+2. py manage.py createsuperuser 
+then set username, email and password
+
+3. change super user password
+
+py manage.py changepassword user_name
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Model 
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Django me model basically tumhara database table ka blueprint hota hai.
+
+Jab tum models.py me ek class bnaate ho, Django usko database me ek table me convert kar deta hai.
+
+Har class ka ek table hota hai aur class ke andar jo fields hoti hain, wo table ke columns ban jaati hain
+
+ORM Layer:-
+
+Hum django me direct database se intrack nh karty middle me ORM layer hoti hai use karty hai.
+
+Object-Relational Mapper (ORM) is a powerful tool that allows developers to 
+interact with a database using Python code instead of raw SQL. It acts as 
+an intermediary, mapping Python objects (models) to database tables and 
+translating Python operations into SQL queries
+
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Day 06  -- Relational Model
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Relational Model Django me ka matlab hai ke tum database tables ko Django ke Models (classes) se represent karte ho.
+
+Har Model = ek table
+
+Har Attribute (field) = ek column
+
+Har Object (instance) = ek row
+
+CASCADE ek referential action hai database me. Matlab agar tum parent table ki ek row delete/update karte ho to uske sath related child table ki rows bhi delete/update ho jati hain.
+
+
+
+
+
+
+
+
+
+
+
 
 
 

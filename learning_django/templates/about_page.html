@@ -7,3 +7,12 @@ About Page
 {% block content %}
 <h1>About page nav bar</h1>
 {% endblock  %}
+
+
+{% for users in user_detail %}
+
+ <div>
+    <img src="{{user.user_image.url}}" alt="">
+ </div>
+
+{% endfor  %}

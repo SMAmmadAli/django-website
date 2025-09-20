@@ -5,5 +5,14 @@ Home Page
 {% endblock %}
 
 {% block content %}
-<h1>nav bar content</h1>
+<h1>Ammad</h1>
+
+{% for users in user_detail %}
+
+ <div>
+    <img src="{{users.user_image.url}}" alt="">
+ </div>
+
+{% endfor  %}
 {% endblock  %}
+

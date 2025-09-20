@@ -1,5 +1,6 @@
 from django.http import HttpResponse
 from django.shortcuts import render
+from about.models import UserDetail
 
 def home(request):
     # return HttpResponse("Hello, world! this is my home page")
@@ -11,4 +12,5 @@ def about(request):
 
 def contact(request):
     # return HttpResponse("This is contact screen")
-    return render(request, 'contact_page.html')
+    user_detail = UserDetail.objects.all()
+    return render(request, 'contact_page.html', {"user_detail": user_detail})
