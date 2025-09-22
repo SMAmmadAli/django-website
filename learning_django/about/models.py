@@ -18,3 +18,22 @@ class UserDetail(models.Model):
 
     def __str__(self):
         return self.user_name   
+    
+
+class UserProfile(models.Model):
+    user = models.OneToOneField(UserDetail, on_delete=models.CASCADE)
+    bio = models.TextField(blank=True, null=True)
+    phone_number = models.CharField(max_length=15, blank=True, null=True)
+
+    def __str__(self):
+        return f"{self.user.user_name} Profile"
+    
+
+class Post(models.Model):
+    user = models.ForeignKey(UserDetail, on_delete=models.CASCADE, related_name= "post")
+    title = models.CharField(max_length=100)
+    content = models.TextField()
+    create_at = models.DateTimeField(default=timezone.now)
+
+    def __str__(self):
+        return f"{self.title} by {self.user.user_name}"

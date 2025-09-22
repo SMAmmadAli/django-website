@@ -154,7 +154,34 @@ Har Object (instance) = ek row
 CASCADE ek referential action hai database me. Matlab agar tum parent table ki ek row delete/update karte ho to uske sath related child table ki rows bhi delete/update ho jati hain.
 
 
+OneToOne → CNIC / Passport
 
+ForeignKey → Posts / Orders
+
+ManyToMany → Hobbies / Friends
+
+
+OneToOne
+
+Socho tum ek user ho aur tumhari CNIC (ID card) hai.
+Har user ka sirf 1 CNIC hota hai.
+
+User --- Profile (1:1)
+
+ForeignKey (One-to-Many)
+
+Socho tum ek user ho aur tumhare bohot sare posts (Facebook ya Insta par) ho sakte hain.
+1 user → multiple posts
+
+User --- Post (1:many)
+
+ManyToMany
+
+Socho tumhari hobbies hain (cricket, football, painting).
+Aur ek hobby ko bohot sare users bhi pasand karte hain.
+user ↔ hobby (many-to-many)
+
+User --- Hobby (many:many)
 
 
 
